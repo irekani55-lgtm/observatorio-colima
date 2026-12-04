@@ -13,6 +13,9 @@ export default function Acerca() {
         <p>
           El Observatorio Legislativo Colima es un proyecto ciudadano e independiente. <strong>No es un sitio oficial</strong> del H. Congreso del Estado de Colima, del Instituto Electoral del Estado de Colima ni de ningún gobierno.
         </p>
+        <p className={claseNuevo()}>
+          Se desarrolló como proyecto de residencia profesional del Instituto Tecnológico de Colima en el H. Congreso del Estado de Colima. Trata por igual a las 25 diputaciones.
+        </p>
       </EncabezadoPagina>
       <Nuevo texto="página nueva: quién lo hace, cómo corregir un dato, uso de los datos y privacidad" />
 
