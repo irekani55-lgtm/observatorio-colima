@@ -25,7 +25,7 @@ export default function Acerca() {
           <li>Solo usamos documentos oficiales, y cada número lleva a su documento.</li>
           <li>No calificamos a nadie ni hacemos rankings: mostramos cada dato por separado.</li>
           <li>No cambiamos el registro oficial. Si algo no cuadra, lo anotamos en la <Link to="/fuentes#bitacora">bitácora pública</Link> con su explicación.</li>
-          <li>No recibimos dinero de partidos políticos, candidaturas, del Congreso ni de ninguna dependencia de gobierno. Si algún día recibimos apoyo, aquí diremos de quién y para qué.</li>
+          <li>No recibimos dinero de partidos políticos ni de candidaturas. Si el Observatorio recibe algún apoyo o pago, aquí diremos de quién y para qué.</li>
         </ul>
       </section>
 
